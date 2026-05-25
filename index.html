@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalla Radhika | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    color:white;
+    background:linear-gradient(-45deg,#0f172a,#1e3a8a,#7c3aed,#0891b2);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.glass{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:40px;
+    width:90%;
+    max-width:700px;
+    box-shadow:0 8px 30px rgba(0,0,0,.3);
+    animation:fadeUp 1.5s ease;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    animation:float 3s ease-in-out infinite;
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 28px;
+    background:white;
+    color:#2563eb;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Skills */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.skill:hover{
+    transform:translateY(-12px);
+}
+
+/* Projects */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.project img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,.2);
+}
+
+/* Animations */
+
+@keyframes float{
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes bgMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Radhika</div>
+
+```
+<ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+```
+
+</nav>
+
+<section class="hero" id="about">
+
+```
+<div class="glass">
+
+    <img src="image.jpeg" class="profile" alt="Radhika">
+
+    <h1>Kalla Radhika</h1>
+
+    <p>
+        Web Developer • Python Learner • Future Software Engineer
+    </p>
+
+    <a href="#projects" class="btn">View My Projects</a>
+
+</div>
+```
+
+</section>
+
+<section id="skills">
+
+```
+<h2 class="title">My Skills</h2>
+
+<div class="skills">
+
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">Bootstrap</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Python</div>
+    <div class="skill">GitHub</div>
+
+</div>
+```
+
+</section>
+
+<section id="projects">
+
+```
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+    <div class="project">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900" alt="">
+        <div class="project-content">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio website.</p>
+        </div>
+    </div>
+
+    <div class="project">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900" alt="">
+        <div class="project-content">
+            <h3>Student Performance Analysis</h3>
+            <p>Python data analysis project using charts.</p>
+        </div>
+    </div>
+
+    <div class="project">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="">
+        <div class="project-content">
+            <h3>Image Gallery</h3>
+            <p>Responsive gallery using CSS Grid.</p>
+        </div>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section id="contact" class="contact">
+
+```
+<h2 class="title">Contact Me</h2>
+
+<p>📧 kallaradhika30@gmail.com</p>
+<p>📱 +91 9704417795</p>
+<p>📍 India</p>
+```
+
+</section>
+
+<footer>
+    © 2026 Kalla Radhika | All Rights Reserved
+</footer>
+
+</body>
+</html>
